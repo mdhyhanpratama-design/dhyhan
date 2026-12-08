@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M. Dhyhan Pratama — Personal Portfolio</title>
+  <meta name="description" content="Portofolio M. Dhyhan Pratama, mahasiswa Universitas Muhammadiyah Bengkulu.">
+  <meta name="theme-color" content="#09080a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#about">Lewati ke konten</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#home" class="logo" aria-label="Beranda">MD<span>.</span></a>
+      <nav class="nav__menu" id="menu" aria-label="Navigasi utama">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="nav__cta">Let's Talk <span aria-hidden="true">↗</span></a>
+      <button class="nav__toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__word" aria-hidden="true">PORTFOLIO</div>
+
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1>
+            <span class="hero__hello">Hello, I'm</span>
+            <span class="hero__name" data-split>M. Dhyhan</span>
+            <span class="hero__name" data-split>Pratama.</span>
+          </h1>
+          <p class="hero__role intro">Mahasiswa<br>Universitas Muhammadiyah Bengkulu</p>
+          <p class="hero__desc intro">Sedang belajar, mencoba hal baru, dan mendokumentasikan setiap proses lewat portofolio ini.</p>
+          <div class="hero__actions intro">
+            <a href="#about" class="btn btn--solid">Explore My Portfolio <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn--line">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- FOTO PROFIL: ganti src dengan fotomu, mis. assets/profile.jpg -->
+        <figure class="hero__photo">
+          <img src="fotoo.jpeg" alt="Foto profil M. Dhyhan Pratama" width="800" height="1000">
+        </figure>
+
+        <dl class="hero__facts intro">
+          <div><dt>NPM</dt><dd>2657201061</dd></div>
+          <div><dt>Kelas</dt><dd>1.2</dd></div>
+          <div><dt>Jenjang pendidikan</dt><dd>4</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- STRIP BERJALAN -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>SD 42 Bengkulu Tengah</span><i>✦</i><span>SMP 15 Bengkulu Tengah</span><i>✦</i><span>SMKN 1 Kota Bengkulu</span><i>✦</i><span>Universitas Muhammadiyah Bengkulu</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section section--light" id="about">
+      <div class="wrap about">
+        <div class="reveal">
+          <p class="eyebrow">01 / About Me</p>
+          <h2 class="title">Belajar dulu.<br><em>Lalu berkarya.</em></h2>
+        </div>
+        <div class="about__body reveal">
+          <p class="lead">Halo, saya M. Dhyhan Pratama, mahasiswa Universitas Muhammadiyah Bengkulu.</p>
+          <p>Saat ini saya berada di kelas 1.2. Perjalanan pendidikan saya dimulai di Bengkulu Tengah, berlanjut ke SMKN 1 Kota Bengkulu, dan sekarang di bangku perkuliahan.</p>
+          <p>Lewat website ini, saya mengumpulkan riwayat pendidikan, kemampuan, dan proyek yang saya kerjakan. Isinya akan terus bertambah seiring proses belajar.</p>
+          <dl class="about__info">
+            <div><dt>Nama</dt><dd>M. Dhyhan Pratama</dd></div>
+            <div><dt>NPM</dt><dd>2657201061</dd></div>
+            <div><dt>Kelas</dt><dd>1.2</dd></div>
+            <div><dt>Kampus</dt><dd>Universitas Muhammadiyah Bengkulu</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section--dark" id="education">
+      <div class="wrap edu">
+        <div class="edu__head reveal">
+          <p class="eyebrow">02 / Education</p>
+          <h2 class="title">Langkah demi<br><em>langkah.</em></h2>
+          <p class="muted">Riwayat pendidikan dari sekolah dasar sampai perguruan tinggi.</p>
+        </div>
+        <!-- Ganti "Tahun – Tahun" dengan tahun masuk dan lulus -->
+        <ol class="timeline">
+          <li class="reveal"><span class="timeline__no">01</span><div><small>Sekolah Dasar</small><h3>SD 42 Bengkulu Tengah</h3></div><time>2014 – 2019</time></li>
+          <li class="reveal"><span class="timeline__no">02</span><div><small>Sekolah Menengah Pertama</small><h3>SMP 15 Bengkulu Tengah</h3></div><time>2019 – 2022</time></li>
+          <li class="reveal"><span class="timeline__no">03</span><div><small>Sekolah Menengah Kejuruan</small><h3>SMKN 1 Kota Bengkulu</h3></div><time>2022 – 2025</time></li>
+          <li class="reveal is-current"><span class="timeline__no">04</span><div><small>Perguruan Tinggi</small><h3>Universitas Muhammadiyah Bengkulu</h3></div><time>Sekarang</time></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--light" id="skills">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow">03 / Skills</p>
+          <h2 class="title">Bekal yang<br><em>terus diasah.</em></h2>
+        </div>
+        <!-- Tambah, hapus, atau ubah kartu sesuai kemampuanmu -->
+        <div class="skills">
+          <article class="skill reveal"><span class="skill__icon">&lt;/&gt;</span><h3>HTML</h3><p>Menyusun struktur halaman web.</p></article>
+          <article class="skill reveal"><span class="skill__icon">{ }</span><h3>CSS</h3><p>Mengatur tampilan dan tata letak.</p></article>
+          <article class="skill reveal"><span class="skill__icon">JS</span><h3>JavaScript</h3><p>Menambahkan interaksi pada web.</p></article>
+          <article class="skill reveal"><span class="skill__icon">Aa</span><h3>Microsoft Office</h3><p>Dokumen, data, dan presentasi.</p></article>
+          <article class="skill reveal"><span class="skill__icon">K</span><h3>Komukasi</h3><p>Mampu berkomunikasi dengan baik</p></article>
+          <article class="skill reveal"><span class="skill__icon">G</span><h3>Desain Grafis</h3><p>bisa membuat desain grafis</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section--dark" id="projects">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow">04 / Projects</p>
+          <h2 class="title">Ruang untuk<br><em>karya saya.</em></h2>
+        </div>
+        <!-- Salin satu blok <article> untuk menambah proyek. Isi popup ada di dalam <template>. -->
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__img"><img src="fotografer.jpeg" alt="Gambar Proyek 1" loading="lazy" width="1200" height="800"></div>
+            <div class="project__body"><span class="project__no">01</span><div><h3>FOTOGRAFER</h3><p>Fotografer di pesta pernikahan</p></div></div>
+            <button type="button" class="project__btn">Lihat Detail <span aria-hidden="true">↗</span></button>
+            <template><p>Jelaskan tujuan proyek, apa yang kamu kerjakan, dan hasilnya.</p><p><strong>Teknologi:</strong> [isi]<br><strong>Tahun:</strong> [isi]<br><strong>Tautan:</strong> [isi]</p></template>
+          </article>
+          <article class="project reveal">
+            <div class="project__img"><img src="fortofolio.jpeg" alt="Gambar Proyek 2" loading="lazy" width="1200" height="800"></div>
+            <div class="project__body"><span class="project__no">02</span><div><h3>PORTOFOLIO</h3><p>portofolio</p></div></div>
+            <button type="button" class="project__btn">Lihat Detail <span aria-hidden="true">↗</span></button>
+            <template><p>Jelaskan tujuan proyek, apa yang kamu kerjakan, dan hasilnya.</p><p><strong>Teknologi:</strong> [isi]<br><strong>Tahun:</strong> [isi]<br><strong>Tautan:</strong> [isi]</p></template>
+          </article>
+          <article class="project reveal">
+            <div class="project__img"><img src="desain.jpg" alt="Gambar Proyek 3" loading="lazy" width="1200" height="800"></div>
+            <div class="project__body"><span class="project__no">03</span><div><h3>DESAIN GRAFIS</h3><p>Hasil desain grafis</p></div></div>
+            <button type="button" class="project__btn">Lihat Detail <span aria-hidden="true">↗</span></button>
+            <template><p>Jelaskan tujuan proyek, apa yang kamu kerjakan, dan hasilnya.</p><p><strong>Teknologi:</strong> [isi]<br><strong>Tahun:</strong> [isi]<br><strong>Tautan:</strong> [isi]</p></template>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--light" id="contact">
+      <div class="wrap contact">
+        <div class="reveal">
+          <p class="eyebrow">05 / Contact</p>
+          <h2 class="title">Mari<br><em>terhubung.</em></h2>
+          <p class="muted">Punya ide, ajakan kolaborasi, atau sekadar ingin menyapa? Silakan hubungi saya.</p>
+          <a href="#contact" class="btn btn--solid" data-contact="main">Hubungi Saya <span aria-hidden="true">↗</span></a>
+        </div>
+        <!-- Isi data kontak di bagian paling atas js/script.js -->
+        <ul class="contact__list">
+          <li class="reveal"><a href="#contact" data-contact="instagram"><small>Instagram</small><strong>dhyhan_</strong><span aria-hidden="true">↗</span></a></li>
+          <li class="reveal"><a href="#contact" data-contact="whatsapp"><small>WhatsApp</small><strong>6285381294232</strong><span aria-hidden="true">↗</span></a></li>
+          <li class="reveal"><a href="#contact" data-contact="email"><small>Email</small><strong>mdhyhanpratama@gmail.om</strong><span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div><p class="footer__name">M. Dhyhan Pratama<span>.</span></p><p>NPM 2657201061 · Universitas Muhammadiyah Bengkulu</p></div>
+      <div class="footer__right"><a href="#home">Kembali ke atas ↑</a><p>© <span id="year">2026</span> M. Dhyhan Pratama</p></div>
+    </div>
+  </footer>
+
+  <dialog class="modal" aria-labelledby="modal-title">
+    <button type="button" class="modal__close" aria-label="Tutup">✕</button>
+    <img class="modal__img" src="assets/project-1.svg" alt="">
+    <div class="modal__body"><h3 id="modal-title"></h3><div class="modal__text"></div></div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
